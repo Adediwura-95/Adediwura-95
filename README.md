@@ -1,20 +1,20 @@
 <!-- Banner -->
 <img src="https://github.com/temidataspot/temidataspot/blob/main/banner.gif" alt="Welcome Banner" width="100%"/>
 
-<h1 align="center">Temi Priscilla Jokotola</h1>
-<h3 align="center">Data Scientist</h3>
+<h1 align="center">Adebiyi Mary Anuoluwapo</h1>
+<h3 align="center">Data Analyst</h3>
 
 <p align="center">
-  Turning complex data into actionable insights | Building AI solutions that solve real-world problems
+  Turning complex data into actionable insights | Building dashboards & report
 </p>
 
 ---
 
 ## About Me
-- I analyse complex datasets, uncover actionable insights, and develop AI/ML models that drive real-world impact.  
-- I design intelligent applications for forecasting, automation, and ethical decision-making.  
-- I am passionate about storytelling through data — creating visual, meaningful, and human-centred insights.  
-- I leverage data to create positive change across health, business, education, and community initiatives.
+- I analyse c
+- jjjj
+- kk
+- 
 
 ---
 
@@ -32,50 +32,12 @@
 ---
 
 
-## Browse Projects by Categories
-
-<a href="https://github.com/temidataspot/port-repo/blob/main/health.md">
-  <img src="https://img.shields.io/badge/HEALTHCARE-8da0cb.svg?style=for-the-badge&logoColor=white" alt="HEALTHCARE" />
-</a>&nbsp;&nbsp;
-<a href="https://github.com/temidataspot/port-repo/blob/main/cross_industry.md">
-  <img src="https://img.shields.io/badge/CROSS_INDUSTRY-fdb8b8.svg?style=for-the-badge&logoColor=white" alt="CROSSINDUSTRY" />
-</a>&nbsp;&nbsp;
-<a href="https://github.com/temidataspot/port-repo/blob/main/ai.md">
-  <img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-fffd78.svg?style=for-the-badge&logoColor=white" alt="AI" />
-</a>
-
-
----
----
-
-## <h3> Certifications</h3>
-
-<p align="left">
-  <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=2AACF5643ECD0EBEA4815D3808805CDDDD4407F249BAB4EB8B98E880A9C0F3E6">
-    <img src="https://logos-world.net/wp-content/uploads/2020/09/Oracle-Logo.png" alt="Oracle Certified" width="90" style="margin-right: 20px;"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://coursera.org/verify/professional-cert/QQJD3NPHM7VG">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google Certified" width="90" style="margin-right: 20px;"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.verify.certiport.com/badges/ePcJ-4wBC">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft Certified" width="90"/>
-  </a>
-</p>
-
 
 ---
 *Looking for something specific? Search my repos by keyword, or drop a message!*
 
 ---
--  I’m currently writing a statistics book
--  I’m looking to collaborate on Niche-based Automations
--  I’m looking for help with AWiDS
--  Ask me about Statistics and how to make the perfect coffee
--  How to reach me: [Email](mailto:globaltemi98@gmail.com)
--  Pronouns: SHE/HER
--  Fun fact: I spend too much money on books.
+
 
 ##  GitHub Stats
 
@@ -87,20 +49,20 @@
 ---
 
 ## Currently Exploring
-- Reinforcement learning & Advanced deep learning models
-- Experimenting with Langchain and Gen AI tools
+- jjj
+- kkk
 
 ---
 
 ## Connect with Me 
 <p align="center">
-  <a href="https://linkedin.com/in/temiloluwa-priscilla-jokotola" target="_blank">
+  <a href="https://linkedin.com/in" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://twitter.com/yourhandle" target="_blank">
     <img src="https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
   </a>
-  <a href="https://jokotola.wixsite.com/priscilla/" target="_blank">
+  <a href="" target="_blank">
     <img src="https://img.shields.io/badge/-Website-000?style=for-the-badge&logo=website&logoColor=white" />
   </a>
 </p>
